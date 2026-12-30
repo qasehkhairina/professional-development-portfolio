@@ -1,4 +1,5 @@
 ## Hello, Let's get to know me.👋 
+My name is Nur Qaseh Khairina and I am a first year of Computer Network and Security student.
 Skills and interest
 1.Programming
 2.Design in Canva
