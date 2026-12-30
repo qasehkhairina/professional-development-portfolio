@@ -1,5 +1,8 @@
-## Hello, I'm Qaseh 👋 
-
+## Hello, Let's get to know me.👋 
+Skills and interest
+1.Programming
+2.Design in Canva
+3.
 <!--
 **qasehkhairina/qasehkhairina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
